@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="edgar-filings">
+  <rect width="512" height="512" rx="96" fill="#0B3D2E"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="#145C43"/>
+  <rect x="128" y="108" width="256" height="296" rx="16" fill="#F4EFE4"/>
+  <rect x="160" y="156" width="192" height="16" rx="8" fill="#0B3D2E"/>
+  <rect x="160" y="196" width="192" height="12" rx="6" fill="#6B8F80"/>
+  <rect x="160" y="228" width="160" height="12" rx="6" fill="#6B8F80"/>
+  <rect x="160" y="260" width="192" height="12" rx="6" fill="#6B8F80"/>
+  <rect x="160" y="292" width="128" height="12" rx="6" fill="#6B8F80"/>
+  <text x="256" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#F4EFE4">EDGAR</text>
+</svg>

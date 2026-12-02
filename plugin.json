@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "edgar-filings",
+  "version": "0.1.0",
+  "description": "Look up a SEC filer, list official EDGAR filings, and fetch a filing's full text from data.sec.gov and www.sec.gov/Archives/edgar only.",
+  "author": {
+    "name": "ii blue"
+  },
+  "license": "MIT",
+  "keywords": [
+    "sec",
+    "edgar",
+    "filings",
+    "10-K",
+    "8-K"
+  ]
+}
